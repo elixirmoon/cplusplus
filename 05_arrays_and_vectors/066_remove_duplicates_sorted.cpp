@@ -1,0 +1,18 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int arr[] = {1, 1, 2, 2, 2, 3, 4, 4, 5};
+    int n = 9, j = 0;
+
+    for (int i = 1; i < n; i++) {
+        if (arr[i] != arr[j]) {
+            j++;
+            arr[j] = arr[i];
+        }
+    }
+
+    for (int i = 0; i <= j; i++) cout << arr[i] << " ";
+    cout << endl;
+    return 0;
+}
